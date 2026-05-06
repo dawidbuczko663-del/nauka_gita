@@ -13,6 +13,6 @@ function srednia_wazona(array $liczby, array $wagi)
 }
 
 $liczby = [5, 3, 2];
-$wagi = [2, 1, 3];
+$wagi = [7, 1, 3];
 
 echo srednia_wazona($liczby, $wagi);
